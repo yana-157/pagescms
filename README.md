@@ -7,6 +7,8 @@ An open-source CMS for GitHub. Edit Markdown, YAML, JSON and media in your brows
   <img src=".github/images/collection-light.png" alt="Articles in Pages CMS, with thumbnails, authors and publication dates.">
 </picture>
 
+[Use your editor with multiple websites](USING-YOUR-EDITOR.md)
+
 ## Get started
 
 [Open Pages CMS](https://app.pagescms.org), connect your repository, and add a `.pages.yml` file to define what editors can change. Follow the [quick start](docs/public/quick-start.md) for a working example.
